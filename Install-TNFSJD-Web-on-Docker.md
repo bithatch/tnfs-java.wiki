@@ -27,7 +27,7 @@ Exactly how you configure all parameters for the Docker distribution will depend
 | Port | Protocol | Description |
 | --- | --- | --- |
 | 14080 | HTTP | The TNFS HTTP Web server. |
-| 16384 | HTTPS | The TNFS HTTPS Web server (requires further configuration). |
+| 14443 | HTTPS | The TNFS HTTPS Web server (requires further configuration). |
 
 ## Environment Variables
 
